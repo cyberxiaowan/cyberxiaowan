@@ -11,7 +11,7 @@
 #### 正在维护的开源工具
 
 - 🧠 **[赛博小晚 3.0（cyber-xiaowan）](https://github.com/cyberxiaowan/cyber-xiaowan)** — 装进 Personal Agent 的外挂思考主脑，支持 Grok Bot、Antigravity、Codex、Claude Code、Cursor、Qoder。一行安装：`npx github:cyberxiaowan/cyber-xiaowan`
-- ✍️ **[小晚长图文排版（xiaowan-wechat-layout-skill）](https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill)** — 微信公众号与长图文排版 Skill，做自媒体、写长文可以和赛博小晚配合使用。
+- ✍️ **[小晚长图文排版（xiaowan-wechat-layout-skill）](https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill)** — 微信公众号与长图文排版 Skill，写长文可搭配赛博小晚直接出稿。
 
 ![赛博小晚 3.0 · Personal Agent 外挂大脑](https://raw.githubusercontent.com/cyberxiaowan/cyber-xiaowan/main/assets/architecture-v3.png)
 
@@ -20,5 +20,6 @@
 #### 找到我
 
 - X（Twitter）：[@bbkirstry](https://x.com/bbkirstry)
+- 小红书：[小晚不在](https://www.xiaohongshu.com/user/profile/59a22b27f89a927cb4bc36b0)
 
 希望大家喜欢，祝大家都拥抱 AI！👾
