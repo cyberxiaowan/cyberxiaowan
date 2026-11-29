@@ -1,0 +1,24 @@
+### 你好，这里是小晚不在 🙋
+
+做过品牌和潮玩 IP 营销增长操盘，现在主要研究个人 IP、AI 增长，以及怎么把 Personal Agent、写作工作流和创意玩得更顺手。
+
+平时很多人来找我聊这些事。既然现在有 AI，我就把自己的思考方式、判断逻辑和工作流沉淀出来，开源成大家都能直接用的工具。
+
+我相信接下来就是 **Personal Agent** 的时代——希望你手里的 Agent 更轻一点、更聪明一点，把脑子里的乱麻、决定和需求直接丢给它，让它当你的外挂大脑，帮你把生活、工作、商业和自媒体都理顺。
+
+---
+
+#### 正在维护的开源工具
+
+- 🧠 **[赛博小晚 3.0（cyber-xiaowan）](https://github.com/cyberxiaowan/cyber-xiaowan)** — 装进 Personal Agent 的外挂思考主脑，支持 Grok Bot、Antigravity、Codex、Claude Code、Cursor、Qoder。一行安装：`npx github:cyberxiaowan/cyber-xiaowan`
+- ✍️ **[小晚长图文排版（xiaowan-wechat-layout-skill）](https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill)** — 微信公众号与长图文排版 Skill，做自媒体、写长文可以和赛博小晚配合使用。
+
+![赛博小晚 3.0 · Personal Agent 外挂大脑](https://raw.githubusercontent.com/cyberxiaowan/cyber-xiaowan/main/assets/architecture-v3.png)
+
+---
+
+#### 找到我
+
+- X（Twitter）：[@bbkirstry](https://x.com/bbkirstry)
+
+希望大家喜欢，祝大家都拥抱 AI！👾
