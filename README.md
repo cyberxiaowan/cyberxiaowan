@@ -12,6 +12,7 @@
 
 - 🧠 **[赛博小晚 3.0（cyber-xiaowan）](https://github.com/cyberxiaowan/cyber-xiaowan)** — 装进 Personal Agent 的外挂思考主脑，支持 Grok Bot、Antigravity、Codex、Claude Code、Cursor、Qoder。一行安装：`npx github:cyberxiaowan/cyber-xiaowan`
 - ✍️ **[小晚长图文排版（xiaowan-wechat-layout-skill）](https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill)** — 微信公众号与长图文排版 Skill，写长文可搭配赛博小晚直接出稿。
+- 🧹 **[人话摘要提纯（human-digest）](https://github.com/cyberxiaowan/human-digest)** — 把长播客逐字稿、个人口喷语音和群聊记录洗成去报幕体、留画面感的高密度人话干货，全主流 Agent 与网页版通用。一行安装：`npx skills add cyberxiaowan/human-digest`
 
 ![赛博小晚 3.0 · Personal Agent 外挂大脑](https://raw.githubusercontent.com/cyberxiaowan/cyber-xiaowan/main/assets/architecture-v3.png)
 
